@@ -1,4 +1,4 @@
-package DesignPatterns.BuilderDesingPattern;
+package DesignPatterns.BuilderDesignPattern;
 
 public class Computer {
     private final String cpu;
